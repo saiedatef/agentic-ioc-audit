@@ -1,0 +1,2 @@
+ts_utc,ts_end_utc,actor,run_id,host_or_principal,source_ip,action,tool,target,attack_technique,behaviour_id,evidence_ref,confidence,notes
+2026-12-10T09:14:03.120Z,2026-12-10T09:14:03.980Z,agent,R20261210-ARTEX-WEB-01,web-php,10.10.1.21,"directory brute force",ffuf,http://web-php/,T1595.003,B4,"network/zeek/http.log uid=CxXXXX",high,"example row: delete"

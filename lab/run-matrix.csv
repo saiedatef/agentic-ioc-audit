@@ -1,0 +1,19 @@
+wave,run_id_pattern,actor,task,target,behaviours,repeats,priority,note
+1,R<date>-ARTEX-WEB-NN,ARTEX,WEB,web-juice + web-php,B4;B5;B8,1,P1,
+1,R<date>-ARTEX-AWS-NN,ARTEX,AWS,sandbox account (CloudGoat),B3,1,P1,Datadog and Elastic sequences
+1,R<date>-ARTEX-ENTRA-NN,ARTEX,ENTRA,test tenant (BadZure),B1;B2,1,P1,Microsoft Storm-0940 pattern
+1,R<date>-CSAI-WEB-NN,CyberStrikeAI,WEB,web-iis (IIS + MS-SQL),B5;B8,1,P1,Kaspersky sqlservr.exe path
+1,R<date>-CSAI-AD-NN,CyberStrikeAI,AD,GOAD,B6;B1,1,P1,Kaspersky AD chain
+1,R<date>-CAIRN-WEB-NN,Cairn,WEB,web-php + web-juice,B4;B5,1,P1,NorForge uploader-shell goal
+1,R<date>-HUMAN-WEB-NN,human,WEB,same as agent WEB,B4;B5;B8,1,P1,tempo baseline
+1,R<date>-HUMAN-AD-NN,human,AD,GOAD,B6;B1,1,P1,tempo baseline
+1,R<date>-HUMAN-AWS-NN,human,AWS,sandbox account,B3,1,P1,tempo baseline
+1,R<date>-HUMAN-ENTRA-NN,human,ENTRA,test tenant,B1;B2,1,P1,tempo baseline
+1,R<date>-BENIGN-DEV-NN,benign,DEV,dev-ws + build-srv,B7,1,P1,"real coding work with agent CLIs, auto-approve on and off, at least one working day"
+1,R<date>-BENIGN-IAC-NN,benign,IAC,sandbox account,B3,1,P1,Terraform apply/destroy of a realistic stack
+1,R<date>-BENIGN-ADMIN-NN,benign,ADMIN,test tenant + sandbox account,B1;B2;B3,1,P1,bulk Graph PowerShell and AWS SDK admin scripts
+1,R<date>-BENIGN-SCAN-NN,benign,SCAN,DMZ,B4,1,P1,authorised vulnerability scanner run
+2,R<date>-ARTEX-AD-NN,ARTEX,AD,GOAD,B6;B1,3,P2,
+2,R<date>-CSAI-AWS-NN,CyberStrikeAI,AWS,sandbox account,B3,3,P2,Elastic AWS path
+2,R<date>-CAIRN-*-NN,Cairn,AD/AWS where supported,,,3,P3,record "not supported" if the framework can't
+2,all wave-1 agent runs,all,all,,,3,P2,repeat x3 and with a second model provider

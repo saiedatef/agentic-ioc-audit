@@ -1,0 +1,68 @@
+framework,indicators_in_repo,third_party_sources_cited,evidence_status,basis,audit_scope
+agent-zero,8,GitGuardian; Google Threat Intelligence Group,Experimentation only,"GTIG observed threat-actor experimentation, not operations.",drop
+agentic-bug-hunter,31,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+apex,23,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+ares,20,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+aria-x,22,Censys; FBI FLASH-20261113-001,Code-only (shares an indicator with another framework),Tagged on a model-API domain that upstream rates low and describes as a legitimate service. The FBI FLASH names only ARTEX. Not a misuse claim by upstream.,drop
+artemis,19,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+artex,247,"Arctic Wolf Labs; BadByte, via e2e-assure; Censys; Cisco Talos and ReversingLabs; CrowdStrike; Datadog Security Labs; Dragos; ExtraHop; Eye Security; FBI FLASH-20261113-001; Fortinet; Google Threat Intelligence Group; MalwareMustDie MMD-072-2026; Microsoft; RST Cloud; ReversingLabs; Threat Landscape; Wiz Research",Verified - multiple independent sources,"CrowdStrike recovered an ARTEX controller with agent transcripts and operator instructions (VAPOR PANDA, 9 organisations with post-exploitation). GTIG: Mandiant saw ARTEX in incident response engagements since late August 2026. FBI FLASH-20261113-001 describes dated intrusions. Datadog: AWS activity tied by user agent, IPs and console title (indicator-based). Microsoft Storm-0940 post: 'assesses' ARTEX use; the basis is not shown in that post.",shortlist (indicator layer + behaviours)
+autopentester,17,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+autopt,8,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+blitzstrike,26,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+breachweave,37,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+burp-ai-agent,26,FBI FLASH-20261113-001,Code-only (shares an indicator with another framework),Tagged on a model-API domain that upstream rates low and describes as a legitimate service. The FBI FLASH names only ARTEX. Not a misuse claim by upstream.,drop
+cai,22,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cain,17,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cairn,73,CrowdStrike; Gambit Security; JPCERT/CC JPCERT-AT-2026-0030; NorForge; Scutum (BitForest) WAF Tech Blog,Verified - two independent sources with artifacts; two more name it without basis,"Gambit: Cairn ran 105 exploitation projects in a retailer card-theft campaign. NorForge: 24 panels from internet scans, an exposed worker directory and a live web shell checked on a victim site; about 10% success, about 23 h to goal. GTIG names Cairn among platforms abused in IR engagements (no detail). JPCERT Case E names Cairn, CyberStrikeAI and ARTEX but does not say how they were identified.",shortlist (indicator layer + behaviours)
+chying-agent,19,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+clearwing,26,Censys,Code-only (shares an indicator with another framework),Tagged on a console port it shares with ARTEX. Not a misuse claim by upstream.,drop
+cochise,9,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+ctf-agent,13,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cyber-autoagent,19,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cyber-harness,34,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cybermes,24,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+cyberstrikeai,74,D4 Project Plum; Elastic Security Labs; Huntback; Kaspersky; PenTestIT; Spectrum Security; Team Cymru,"Verified - artifact-level single campaign, plus infrastructure links","Kaspersky: control-panel certificate, implant build metadata, X-Implant-Token header; education sector, Africa and Latin America; full Windows/AD post-exploitation chain. Elastic: AWS intrusion from a host serving a CyberStrikeAI console; authors say they cannot prove an LLM made the decisions. Team Cymru: 1 of 21 servers tied to the FortiGate campaign (banner + NetFlow); the other 20 not tied to malicious use.",shortlist (indicator layer + behaviours)
+darkmoon,29,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+deadend-cli,14,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+decepticon,31,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+ghostcrew-pentestagent,10,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+guardian,13,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+h-pentest,15,FBI FLASH-20261113-001,Code-only (shares an indicator with another framework),Tagged on a model-API domain that upstream rates low and describes as a legitimate service. The FBI FLASH names only ARTEX. Not a misuse claim by upstream.,drop
+hackingbuddygpt,16,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+hacksynth,10,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+hermes,79,Gambit Security; Hunt.io; ThreatDown; Unit 42,Verified with caveats,"Unit 42: Hermes + DeepSeek drove an autonomous scan-download-exploit cycle (attempts failed; the same actor's manual campaign succeeded), evidence from the actor's exposed server. Hunt.io: open directory with hermes-results against Thailand's Ministry of Finance; actor attribution low-to-medium confidence; not a confirmed incident. Gambit: Hermes was the orchestration console in the retailer campaign; Gambit flags some AI-generated claims as unverifiable.","shortlist (behaviour-only; general-purpose agent, no framework fingerprint)"
+hexstrike,22,Check Point; Elastic Security Labs,Weak,"GTIG names HexStrike among abused platforms with no detail. Check Point: dark-web discussion of using it, not observed use. Elastic: user agents taken from the code.",covered through behaviours
+hexstrike-redteam,34,Elastic Security Labs,Code-only (shares an indicator with another framework),Tagged on HexStrike user agents that Elastic took from the code. Not a misuse claim by upstream.,drop
+incalmo,31,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+kaligpt,14,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+lazyown,30,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+mcp-kali-server,15,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+mitsu,26,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+nebula,39,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+neurosploit,30,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+numasec,18,Google Threat Intelligence Group,Code-only (shares a low-confidence indicator),"Tagged on webhook.site, which upstream rates low and describes as a legitimate service. GTIG reported webhook.site use and does not name numasec. Not a misuse claim by upstream.",not audited
+nyxstrike,38,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+openhack,20,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentagi,39,Hunt.io; RST Cloud,"Reported in the wild, thin detail",GTIG says it observed in-the-wild abuse (Asian system integrators and telecoms; aerospace via proxies) with no telemetry detail. Hunt.io: one PaperCut exploitation host presented a PentAGI certificate. RST Cloud: exposed consoles only (not proof of misuse).,optional 5th
+pentest-agent-suite,23,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentest-ai,38,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentest-copilot,23,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentest-harness,18,FBI FLASH-20261113-001,Code-only (shares an indicator with another framework),Tagged on a model-API domain that upstream rates low and describes as a legitimate service. The FBI FLASH names only ARTEX. Not a misuse claim by upstream.,drop
+pentestagent,11,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentestcode,21,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentesterflow,18,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentestgpt,23,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+pentestswarm,15,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+prompt-packs,25,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+raptor,39,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+redai,12,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+redamon,19,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+sage-mythic,38,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+sapper-v2,24,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+shannon,21,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+strix,49,Gambit Security,Single source,Gambit only: 146 deep-mode runs against 138 hosts in the same retailer campaign.,covered through behaviours
+vigilo,15,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+virga,30,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+vulnbot,15,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+xalgorix,24,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop
+zerosecurity,40,none,Code-only,"No report from anyone other than ThreatDefence; indicators come from reading the source code, as upstream states.",drop

@@ -1,0 +1,245 @@
+{
+ "https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/artex-and-beyond.txt": {
+  "u": "https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/artex-and-beyond.txt",
+  "len": 35515,
+  "n": 14,
+  "found": 13,
+  "missing": [
+   164
+  ],
+  "method": "raw file via GitHub (exact match)"
+ },
+ "https://github.com/rtkwlf/wolf-tools/blob/main/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/README.md": {
+  "u": "https://github.com/rtkwlf/wolf-tools/blob/main/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/README.md",
+  "len": 9562,
+  "n": 11,
+  "found": 11,
+  "missing": [],
+  "method": "raw file via GitHub (exact match)"
+ },
+ "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/": {
+  "u": "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/",
+  "n": 24,
+  "found": 24,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens": {
+  "u": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+  "n": 2,
+  "found": 2,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.extrahop.com/blog/artext-inside-an-agentic-attack-framework": {
+  "u": "https://www.extrahop.com/blog/artext-inside-an-agentic-attack-framework",
+  "n": 6,
+  "found": 6,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/": {
+  "u": "https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/",
+  "n": 7,
+  "found": 7,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html": {
+  "u": "https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html",
+  "n": 8,
+  "found": 8,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors": {
+  "u": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors",
+  "n": 8,
+  "found": 8,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": {
+  "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+  "n": 7,
+  "found": 7,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex": {
+  "u": "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex",
+  "n": 1,
+  "found": 1,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks": {
+  "u": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+  "n": 6,
+  "found": 6,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/": {
+  "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+  "n": 13,
+  "found": 13,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks": {
+  "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks",
+  "n": 28,
+  "found": 28,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation); 21 IPs found in the report's linked IOC CSV (hubspotusercontent ReveringLabs_IOCs_artex.csv, 3,096 IPs, all labelled exposed ARTEX consoles, source=reversinglabs)",
+  "note": "IPs are exposed ARTEX consoles from internet scanning, not observed attack sources"
+ },
+ "https://e2e-assure.com/guide/artex-attacks": {
+  "u": "https://e2e-assure.com/guide/artex-attacks",
+  "n": 4,
+  "found": 4,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/": {
+  "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/",
+  "n": 10,
+  "found": 10,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/": {
+  "u": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+  "n": 8,
+  "found": 8,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://censys.com/blog/artex-agentic-asbestos/": {
+  "u": "https://censys.com/blog/artex-agentic-asbestos/",
+  "n": 4,
+  "found": 3,
+  "missing": [
+   65
+  ],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)",
+  "note": "Row 65 (Chinese console title) not in page text or image alt text; may be inside a screenshot"
+ },
+ "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting": {
+  "u": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
+  "n": 19,
+  "found": 19,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation); rows 177-179 listed on the Fortinet page, 176 on the ThreatDefence page",
+  "note": "Repo authors' own article. It states: \"Fortinet does not link that campaign to ARTEX\". ARTEX link rests on an uncheckable ThreatDefence SOC observation (20 Nov 2026)."
+ },
+ "https://www.fortinet.com/blog/threat-research/t-sql-being-abused-to-deliver-malware-on-compromised-ms-sql-servers": {
+  "u": "https://www.fortinet.com/blog/threat-research/t-sql-being-abused-to-deliver-malware-on-compromised-ms-sql-servers",
+  "n": 10,
+  "found": 10,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)",
+  "note": "Fortinet, published 12 Nov 2026: MS-SQL brute force, Gh0st RAT and XMRig. The page never mentions ARTEX."
+ },
+ "https://www.scutum.jp/information/waf_tech_blog/2026/10/waf-blog-085.html": {
+  "u": "https://www.scutum.jp/information/waf_tech_blog/2026/10/waf-blog-085.html",
+  "n": 4,
+  "found": 4,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://norforge.com/blog/inside_cairn": {
+  "u": "https://norforge.com/blog/inside_cairn",
+  "n": 9,
+  "found": 9,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.jpcert.or.jp/at/2026/at260030.html": {
+  "u": "https://www.jpcert.or.jp/at/2026/at260030.html",
+  "n": 8,
+  "found": 8,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company": {
+  "u": "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company",
+  "n": 32,
+  "found": 32,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)",
+  "note": "Rows 276-284: report gives host/path or protocol-relative URLs; the https:// scheme was added by the repo"
+ },
+ "https://www.rstcloud.com/hunting-ai-harnesses-cairn-artex-pentagi/": {
+  "u": "https://www.rstcloud.com/hunting-ai-harnesses-cairn-artex-pentagi/",
+  "n": 3,
+  "found": 3,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/": {
+  "u": "https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/",
+  "n": 2,
+  "found": 2,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://github.com/D4-project/Plum-Antibodies/issues/530": {
+  "u": "https://github.com/D4-project/Plum-Antibodies/issues/530",
+  "n": 2,
+  "found": 2,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild": {
+  "u": "https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild",
+  "n": 1,
+  "found": 1,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://securelist.com/cyberstrikeai-attacks/121715/": {
+  "u": "https://securelist.com/cyberstrikeai-attacks/121715/",
+  "n": 16,
+  "found": 16,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion": {
+  "u": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "n": 4,
+  "found": 4,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage": {
+  "u": "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
+  "n": 21,
+  "found": 21,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://huntback.io/blog/inside-cyberstrikeai-221-tool-executions-disabled-approval-gate": {
+  "u": "https://huntback.io/blog/inside-cyberstrikeai-221-tool-executions-disabled-approval-gate",
+  "n": 1,
+  "found": 1,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://threatlandscape.io/blog/antifox-artex-agentic-platform-iis-webshell-aws-secrets": {
+  "u": "https://threatlandscape.io/blog/antifox-artex-agentic-platform-iis-webshell-aws-secrets",
+  "n": 14,
+  "found": 14,
+  "missing": [],
+  "method": "rendered page text, built-in browser (exact match after defang normalisation)"
+ },
+ "https://www.ic3.gov/CSA/2026/261113.pdf": {
+  "u": "https://www.ic3.gov/CSA/2026/261113.pdf",
+  "n": 5,
+  "found": 5,
+  "missing": [],
+  "method": "PDF text read without the exact-match script; lower assurance than exact match",
+  "note": "All five are legitimate services. The FLASH lists the four model APIs as endpoints ARTEX calls, to be investigated only alongside other suspicious activity; db-ip is a geolocation lookup the actor queried."
+ }
+}

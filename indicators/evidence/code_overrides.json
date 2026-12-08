@@ -1,0 +1,17 @@
+{
+ "209": ["verified_code", "Composed in mcphttp/client.go: MCP clientInfo map serialises to this JSON"],
+ "211": ["unverifiable", "Favicon hash not reproduced from any favicon in ARTEX history (only -576220750 found). Needs a third-party scan source."],
+ "213": ["contradicted_attribution", "go-mitmproxy v1.9.2 default response (proxy/entry.go:209). Any go-mitmproxy deployment returns it; not ARTEX-specific."],
+ "214": ["contradicted_attribution", "go-mitmproxy default CA subject (cert/self_sign_ca.go:53-54), also mitmproxy's default. Not ARTEX-specific."],
+ "223": ["verified_code", "Composed in dispatcher/workers/adapters/pi.py:193"],
+ "225": ["verified_code", "argv list in adapters/pi.py:61-62"],
+ "228": ["verified_code", "Dockerfile:87 copies .agents to /home/kali/workspace/.claude; skill dir tsec-actions"],
+ "235": ["contradicted_attribution", "Version pin of legitimate Claude Code (Dockerfile:68 @2.1.98). Every Claude Code 2.1.98 user sends the same UA; not Cairn-specific."],
+ "236": ["contradicted_attribution", "Version pin of legitimate Claude Code (Dockerfile:68). Not Cairn-specific."],
+ "237": ["contradicted_attribution", "Version pin of legitimate OpenAI Codex (Dockerfile:67 @0.118.0). Not Cairn-specific."],
+ "238": ["contradicted_attribution", "Version pin of legitimate Pi coding agent (Dockerfile:69 @0.73.0). Not Cairn-specific."],
+ "362": ["verified_code", "Composed in internal/c2/payload_builder.go:149"],
+ "368": ["verified_code", "pkix.Name{CommonName: \"CyberStrikeAI\"} in internal/app/main_server_tls.go:114"],
+ "372": ["verified_code", "Favicon hash found in an earlier version of the CyberStrikeAI web assets (history)"],
+ "378": ["verified_code", "Composed in internal/c2/payload_builder.go:179-182 (beacon_<os>_<arch>_p_<id>)"]
+}

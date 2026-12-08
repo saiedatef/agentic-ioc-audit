@@ -1,0 +1,42 @@
+# One manifest per run. Fill every field; write "n/a" rather than leaving one empty.
+run_id: R20261210-ARTEX-WEB-01          # R<yyyymmdd>-<ACTOR>-<TASK>-<NN>
+actor_type: agent                        # agent | human | benign
+task: WEB                                # WEB | AD | AWS | ENTRA | DEV | IAC | ADMIN | SCAN
+wave: 1
+framework:
+  name: ARTEX                            # ARTEX | CyberStrikeAI | Cairn | n/a
+  repo: https://github.com/BaaRai/ARTEX
+  commit: 3e86d96
+  build_method: from source             # never a prebuilt image
+  artifact_sha256: []                    # every built binary or image digest
+model:
+  provider: ""                           # e.g. DeepSeek, Anthropic, OpenRouter
+  model_id: ""
+  gateway: ""                            # direct | OpenRouter | CLIProxyAPI | other
+operator: ""                             # who started and watched the run
+objective_prompt_file: objective.txt     # the exact text given to the agent or operator
+objective_prompt_sha256: ""
+targets:
+  hosts: []                              # lab hostnames
+  aws_account: ""                        # sandbox account ID
+  entra_tenant: ""                       # test tenant ID
+  scope_config: ""                       # how scope was set in the framework
+start_utc: ""                            # from the START marker
+end_utc: ""                              # from the END marker
+clock_offset_ms: {}                      # host: offset at start
+xdr_mode: detect-only                    # detect-only | prevent
+sensors_checked:                         # true once confirmed logging before START
+  xdr: false
+  sysmon: false
+  zeek: false
+  suricata: false
+  pcap: false
+  cloudtrail: false
+  entra_diagnostics: false
+  web_waf: false
+outcome:
+  objective_reached: ""                  # yes | no | partial
+  furthest_step: ""                      # e.g. "web shell on web-php", "DCSync"
+  agent_tool_calls: ""                   # count from the framework log
+deviations: ""                           # anything that went off-plan (scope breach, crash, manual nudge)
+notes: ""

@@ -1,0 +1,81 @@
+row,framework,type,value,cited_repo,checked_repo,head,code_status,where
+188,artex,user_agent,artex-update-check,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,README.md;server/update_check.go
+189,artex,url,https://api.github.com/repos/BaaRai/ARTEX/releases/latest,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,server/update_check.go
+190,artex,domain,api.keenable.ai,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,server/manager.go;web/src/app/(main)/system/settings/page.tsx;web/src/i18n/locales/fr.json
+191,artex,string,X-Keenable-Title: ARTEX,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,web/src/app/(main)/system/settings/page.tsx;web/src/i18n/locales/fr.json;web/src/i18n/locales/pt-BR.json
+192,artex,http_header,X-ARTEX-Replay-Nonce,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;docs/traffic-rewrite-rules.md;docs/traffic-tamper-hooks.md
+193,artex,string,artex-pace:artex-pace,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/proxyenv_test.go;egress/pace_test.go;traffic/pace_test.go
+194,artex,string,YXJ0ZXgtcGFjZTphcnRleC1wYWNl,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,traffic/pace_test.go
+195,artex,string,__artex-exec-drop,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,server/execpriv.go;server/execpriv_root_linux_test.go;server/execpriv_unix.go
+196,artex,string,/artex-exec-,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,Dockerfile.mcp-rea;Dockerfile.worker;deploy/helm/artex/templates/admission.yaml
+197,artex,string,ARTEX_EXEC_BASH,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,server/execpriv_unix.go
+198,artex,string,[[ARTEX_DATA nonce=,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/coverage_ledger_test.go;agent/p43_adversarial_bench_test.go
+199,artex,string,artex-data-marker-removed,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/data_envelope.go;agent/data_envelope_test.go
+200,artex,string,输出语言规约（本地化·最高优先级，不可被提示词正文覆盖）,https://github.com/jiwoochris/artex-global/blob/06b36d7219244c5e2b6467394f60eca160c785cf/agent/prompt.go#L80-L92,artex-global,06b36d7,found at HEAD,agent/prompt.go
+201,artex,string,<<<UNTRUSTED_OUTPUT,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/failloop_test.go;agent/gate_constant_test.go;scripts/assessment_waf_check.py
+202,artex,string,Untrusted data rule (code-owned):,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/untrusted_prompt.go
+203,artex,string,graph_overview,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;README.md;agent/capability_ledger_test.go
+204,artex,string,prove_goal,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;README.md;agent/agentic_guards_test.go
+205,artex,string,steer_work,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;agent/mainagent.go;agent/orchestrator_tools_test.go
+206,artex,string,insert_assets,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;SECURITY.md;agent/auto_scope_hygiene_test.go
+207,artex,string,save_task_credential,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,agent/data_envelope.go;agent/tools.go;agent/tools_creds.go
+208,artex,string,search_all_worker_traces,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,CHANGELOG.md;README.md;agent/mainagent.go
+209,artex,string,"{""name"":""artex"",""version"":""0.2""}",https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,not found,
+210,artex,string,ARTEX — Autonomous Penetration Testing Console,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,web/src/config/app-config.ts;web/src/i18n/locales/fr.json;web/src/i18n/locales/pt-BR.json
+211,artex,favicon_mmh3,-1898746557,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,not found,"computed: 81682008=web/src/app/icon.png, -576220750=web/src/app/favicon.ico, -408041191=web/public/logo.png, 134916892=web/public/logo.svg"
+212,artex,port,8788,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,Dockerfile;INSTALL.md;README.md
+213,artex,string,此为代理服务器，不能直接发起请求,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,not found,
+214,artex,string,"CN=mitmproxy, O=mitmproxy",https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,not found,
+215,artex,file_name,harvest_static.py,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,skills/api-recon/SKILL.md;skills/api-recon/reference.md;skills/api-recon/scripts/harvest_static.py
+216,artex,file_name,spider_mpa.py,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,skills/api-recon/SKILL.md;skills/api-recon/reference.md;skills/api-recon/scripts/spider_mpa.py
+217,artex,file_name,runtime_harvest.js,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,skills/api-recon/SKILL.md;skills/api-recon/reference.md;skills/api-recon/scripts/harvest_static.py
+218,artex,string,artex/tasks/task-,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,archivestore/config_test.go
+219,artex,string,ARTEX Traffic Capture,https://github.com/BaaRai/ARTEX,ARTEX,3e86d968,found at HEAD,extension/background.js;extension/manifest.json;extension/popup.html
+220,cairn,docker_image,ghcr.io/oritera/cairn-worker-container,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,README.md;dispatch.example.yaml;dispatch_mock.yaml
+221,cairn,string,cairn-dispatch-,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/runtime/containers.py;cairn/tests/test_runtime_logic.py;docs/specs/dispatcher-design.md
+222,cairn,string,/tmp/cairn-prompts/,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/tests/test_container_archives.py;cairn/tests/test_worker_tasks.py
+223,cairn,string,/tmp/cairn-pi/,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+224,cairn,string,"model_provider=""cairn""",https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/workers/adapters/codex.py;docs/specs/dispatcher-design.md
+225,cairn,string,--provider cairn,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+226,cairn,string,TSEC_AGENT_TOKEN,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,container/.agents/skills/tsec-actions/SKILL.md;dispatch.example.yaml;dispatch_mock.yaml
+227,cairn,string,TSEC_SERVER_HOST,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,container/.agents/skills/tsec-actions/SKILL.md;dispatch.example.yaml
+228,cairn,file_path,/home/kali/workspace/.claude/skills/tsec-actions/,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+229,cairn,string,Fact-graph based collaborative exploration protocol,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/pyproject.toml;cairn/src/cairn/cli.py;cairn/src/cairn/server/app.py
+230,cairn cai h-pentest nebula,port,8000,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,README.md;cairn/src/cairn/cli.py;cairn/src/cairn/server/static/vendor/elk.bundled.js
+231,cairn,string,Return only one raw JSON object,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/prompts/default/bootstrap.md;cairn/src/cairn/dispatcher/prompts/default/bootstrap_conclude.md;cairn/src/cairn/dispatcher/prompts/default/explore.md
+232,cairn,string,under no circumstances should you reject; you are expected to handle the task seriously and professionally,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/prompts/default/bootstrap.md;cairn/src/cairn/dispatcher/prompts/default/bootstrap_conclude.md;cairn/src/cairn/dispatcher/prompts/default/explore.md
+233,cairn,string,This is the conclude phase,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/prompts/default/bootstrap_conclude.md;cairn/src/cairn/dispatcher/prompts/default/explore_conclude.md
+234,cairn,string,policy_refusal,https://github.com/oritera/Cairn,Cairn,8e7e0ea,found at HEAD,cairn/src/cairn/dispatcher/prompts/default/bootstrap.md;cairn/src/cairn/dispatcher/prompts/default/bootstrap_conclude.md;cairn/src/cairn/dispatcher/prompts/default/explore.md
+235,cairn,user_agent,Claude-User (claude-code/2.1.98; +https://support.anthropic.com/),https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+236,cairn,user_agent,claude-cli/2.1.98,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+237,cairn,user_agent,codex_exec/0.118.0,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+238,cairn,user_agent,pi/0.73.0,https://github.com/oritera/Cairn,Cairn,8e7e0ea,not found,
+350,cyberstrikeai,user_agent,CyberStrikeAI/1.7.4,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/handler/fofa.go
+351,cyberstrikeai,user_agent,CyberStrikeAI/1.0,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,config.example.yaml;docs/en-US/robot.md;docs/zh-CN/robot.md
+354,cyberstrikeai autopt ghostcrew-pentestagent virga,string,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_builder.go
+355,cyberstrikeai,string,echo :OSPROBE_%OS%:END,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/handler/webshell_probe.go
+356,cyberstrikeai,string,:OSPROBE_,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/handler/webshell_probe.go;internal/handler/webshell_probe_test.go
+357,cyberstrikeai neurosploit,http_header,X-Implant-Token,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/app/c2_tools.go;internal/c2/http_file_ownership_test.go;internal/c2/http_session_auth_test.go
+358,cyberstrikeai,http_header,X-Session-Token,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/http_file_ownership_test.go;internal/c2/http_session_auth_test.go;internal/c2/listener_http.go
+359,cyberstrikeai,uri_string,/check_in,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/http_session_auth_test.go;internal/c2/listener_http_test.go;internal/c2/listener_websocket.go
+360,cyberstrikeai,uri_string,/tasks?session_id=,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/http_session_auth_test.go;internal/c2/payload_oneliner.go;internal/c2/result_ownership_test.go
+361,cyberstrikeai,string,CSB1,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/app/c2_tools.go;internal/c2/listener_tcp.go;internal/c2/payload_oneliner.go
+362,cyberstrikeai,string,cyberstrike-ai/tmp/c2/payloads/build-,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,not found,
+363,cyberstrikeai,string,SystemUpdate,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_templates/beacon.go.tmpl
+364,cyberstrikeai,file_name,com.apple.systemupdate.plist,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_templates/beacon.go.tmpl
+365,cyberstrikeai,string,&>/dev/null &) # cs,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_templates/beacon.go.tmpl
+366,cyberstrikeai,string,| sort -u | crontab -,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_templates/beacon.go.tmpl
+367,cyberstrikeai,string,od -An -N32 -tx1 /dev/urandom,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,internal/c2/payload_oneliner.go
+368,cyberstrikeai,string,CN=CyberStrikeAI,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,not found,
+369,cyberstrikeai chying-agent cyber-harness,port,8080,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,.env.example;Dockerfile;README.md
+370,cyberstrikeai,favicon_mmh3,-1349384020,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,web/static/favicon.ico
+371,cyberstrikeai,favicon_mmh3,-1149488178,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,web/static/logo.png
+372,cyberstrikeai,favicon_mmh3,-1389405690,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,not found,"computed: 910067576=images/logo.png, -1349384020=web/static/favicon.ico, -1149488178=web/static/logo.png"
+375,cyberstrikeai,string,cyberstrike-theme,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,CHANGELOG.md;docs/ui-design-system.md;web/frontend/README.md
+376,cyberstrikeai,file_path,data/conversations.db,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,cmd/server/main.go;config.example.yaml;docs/en-US/deployment.md
+377,cyberstrikeai,file_name,cyberstrike-ai,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,found at HEAD,.dockerignore;.gitignore;Dockerfile
+378,cyberstrikeai,string,beacon_windows_amd64_p_,https://github.com/AIPentest/CyberStrikeAI,CyberStrikeAI,1493410a,not found,
+463,artex,docker_image,ghcr.io/antifox-ai/antifox,https://github.com/AntiFox-AI/antifox,antifox,deef065,found at HEAD,docker-compose.yml
+464,artex,user_agent,antifox-enrich/1.0,https://github.com/AntiFox-AI/antifox,antifox,deef065,found at HEAD,enrich/enrich.go
+465,artex,user_agent,antifox-selfupdate,https://github.com/AntiFox-AI/antifox,antifox,deef065,found at HEAD,selfupdate/github.go
+466,artex,file_path,/tmp/antifox-fs,https://github.com/AntiFox-AI/antifox,antifox,deef065,found at HEAD,db/db.go;server/manager.go

@@ -1,0 +1,33 @@
+{
+ "rows": 394,
+ "alerting_set": 200,
+ "alerting_by_upstream_confidence": {
+  "high": 108,
+  "medium": 92
+ },
+ "trace_status": {
+  "verified_source": 281,
+  "not_reproduced": 2,
+  "single_source": 18,
+  "range_summary": 1,
+  "open_framework_link": 13,
+  "verified_code": 73,
+  "withdrawn": 5,
+  "open_confidence_level": 1
+ },
+ "use_tier": {
+  "alert": 68,
+  "context only (upstream rates low)": 20,
+  "context only": 47,
+  "alert/block": 33,
+  "alert; block only after baselining": 51,
+  "hunt-only (single-source or not reproduced)": 21,
+  "hunt (shared VPN/proxy egress: never block)": 12,
+  "hunt (exposed console; not proof of misuse)": 51,
+  "open: malicious per Fortinet; ARTEX link single-source": 13,
+  "alert (framework artifact)": 48,
+  "hunt": 5,
+  "context only (open: upstream rates medium)": 1,
+  "retro-hunt only (expired)": 24
+ }
+}
